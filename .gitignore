@@ -1,0 +1,32 @@
+# Build and compiled outputs (kept locally, excluded from Git)
+/build/
+/output/
+/results/
+
+# Lean 4 / Lake package cache and build artifacts
+.lake/
+lean/.lake/
+
+# LaTeX auxiliary files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+texput.log
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+
+# OS and local secrets
+.env
+.DS_Store
+Thumbs.db
