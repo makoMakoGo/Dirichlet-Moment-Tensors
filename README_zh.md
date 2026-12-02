@@ -10,6 +10,12 @@
 [![Proof Status](https://img.shields.io/badge/Formal_Proofs-0_sorry-16A34A)](lean/README.md)
 [![Verification](https://img.shields.io/badge/Python_Checks-Deterministic-F59E0B)](scripts/verify.py)
 
+<br/>
+
+<img src="assets/banner.png" alt="奇数阶单纯形莫尔斯流场与偶数阶重顶点势阱分岔的概念示意" width="92%"/>
+
+*概念导览：奇数阶下内接单纯形顶点锁定的全局 Morse 结构（左）与偶数阶下重顶点内凹成阱、中间隆起非顶点极值脊的对称性破缺分岔（右）。*
+
 </div>
 
 ---
@@ -73,7 +79,8 @@
 Dirichlet_Moment_Tensors/
 ├── README.md                        # 英文主文档（默认入口）
 ├── README_zh.md                     # 简体中文主文档
-├── assets/                          # README 球面景观与相变插图（300 DPI）
+├── assets/                          # 仓库顶部概念头图与 300 DPI 数值景观/相变插图
+│   ├── banner.png
 │   ├── 3d_spherical_landscapes.png
 │   └── phase_diagrams.png
 ├── latex/

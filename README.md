@@ -9,6 +9,12 @@
 [![Proof Status](https://img.shields.io/badge/Formal_Proofs-0_sorry-16A34A)](lean/README.md)
 [![Verification](https://img.shields.io/badge/Python_Checks-Deterministic-F59E0B)](scripts/verify.py)
 
+<br/>
+
+<img src="assets/banner.png" alt="Geometric duality between simplex Morse structure at odd orders and heavy-vertex bifurcation at even orders" width="92%"/>
+
+*Conceptual illustration: universal simplex-locked Morse structure at odd orders (left) versus heavy-vertex basin inversion and nonvertex ridge bifurcation at even orders (right).*
+
 </div>
 
 ---
@@ -72,7 +78,8 @@ See [**`lean/README.md`**](lean/README.md) for the complete statement-by-stateme
 Dirichlet_Moment_Tensors/
 ├── README.md                        # English overview & reproduction guide
 ├── README_zh.md                     # Chinese overview & reproduction guide (简体中文)
-├── assets/                          # README visual summary figures (300 DPI)
+├── assets/                          # Hero banner & 300-DPI visual summary figures
+│   ├── banner.png
 │   ├── 3d_spherical_landscapes.png
 │   └── phase_diagrams.png
 ├── latex/
